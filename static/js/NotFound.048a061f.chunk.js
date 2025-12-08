@@ -1,0 +1,2 @@
+"use strict";(self.webpackChunkyagoda=self.webpackChunkyagoda||[]).push([[810],{7150:(a,s,e)=>{e.r(s),e.d(s,{default:()=>d});e(5043);var u=e(4940),c=e(579);const d=()=>(0,c.jsx)(u.T6,{})}}]);
+//# sourceMappingURL=NotFound.048a061f.chunk.js.map
