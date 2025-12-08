@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/Yagoda/static/css/main.759fb596.css",
-    "main.js": "/Yagoda/static/js/main.a66a9b47.js",
+    "main.js": "/Yagoda/static/js/main.ed5fdd9f.js",
     "Cart.js": "/Yagoda/static/js/Cart.3866f2ff.chunk.js",
     "FullProduct.js": "/Yagoda/static/js/FullProduct.dc862886.chunk.js",
     "NotFound.js": "/Yagoda/static/js/NotFound.048a061f.chunk.js",
@@ -52,13 +52,13 @@
     "static/media/slide-right.svg": "/Yagoda/static/media/slide-right.137db0435cdc7db4ba9b00e33d58275b.svg",
     "static/media/tg.svg": "/Yagoda/static/media/tg.7b032bf17cce1b2087ea5f6478aa894e.svg",
     "main.759fb596.css.map": "/Yagoda/static/css/main.759fb596.css.map",
-    "main.a66a9b47.js.map": "/Yagoda/static/js/main.a66a9b47.js.map",
+    "main.ed5fdd9f.js.map": "/Yagoda/static/js/main.ed5fdd9f.js.map",
     "Cart.3866f2ff.chunk.js.map": "/Yagoda/static/js/Cart.3866f2ff.chunk.js.map",
     "FullProduct.dc862886.chunk.js.map": "/Yagoda/static/js/FullProduct.dc862886.chunk.js.map",
     "NotFound.048a061f.chunk.js.map": "/Yagoda/static/js/NotFound.048a061f.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.759fb596.css",
-    "static/js/main.a66a9b47.js"
+    "static/js/main.ed5fdd9f.js"
   ]
 }
