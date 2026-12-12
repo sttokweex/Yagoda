@@ -1,138 +1,121 @@
-import React ,{useRef} from "react"
-import Slider from "react-slick"
-import "slick-carousel/slick/slick.css";
-import "slick-carousel/slick/slick-theme.css";
-import img1 from '../assets/img/manicure1.svg';
-import img2 from '../assets/img/manicure2.svg'
-import img3 from '../assets/img/manicure3.svg'
-import master1 from '../assets/img/master1.svg'
-import master3 from '../assets/img/master3.svg'
-import master4 from '../assets/img/master4.svg'
-import arrowRSvg from '../assets/img/slide-right2.svg';
-import arrowLSvg from '../assets/img/slide-left.svg';
-import regSvg from '../assets/img/reg.svg'
-import arrowRightSvg from '../assets/img/arrow-right.svg'
-import { EmployeeCard } from "../components/employeeCard";
-import { Link } from "react-router-dom";
-export const Manicure: React.FC = () => {
-    const sliderRef = useRef<Slider>(null);
-  const goToNextSlide = () => {
-    if(sliderRef.current){
-    sliderRef.current.slickNext(); 
-    }
-  };
-  const goToPrevSlide = () => {
-    if(sliderRef.current){
-    sliderRef.current.slickPrev(); 
-    }
-  };
-    const settings = {
-        arrows:false,
-        dots: false,
-        infinite: false,
-        speed: 500,
-        slidesToShow: 3,
-        slidesToScroll: 1,
-        style:{width:'63%'}, responsive: [
-            {
-              breakpoint: 960,
-              settings: {
-                centerMode:true,
-                slidesToShow: 1,
-                slidesToScroll: 1,
-              }
-            },{
-                breakpoint: 1300,
-                settings: {
-                  slidesToShow: 2,
-                  slidesToScroll: 1,
-              
-                }
-              }
-          ],
-      };
-      const images = [img1,img2,img3,img3]
-    return(<div>
-        <div className="navigation"><Link to="/"><p>Главная</p></Link> / <Link to="/service-catalog"><p>Каталог услуг</p></Link>/<Link to="/service-catalog/manicure"><p>Маникюр</p></Link></div>
-                <div className="title">Маникюр</div>
-                    <div className="block" style={{height:'450px'}}>
-                        <div className="price_list_text">Прайс-лист</div>
-                        <div style={{width:'100px',borderTop:'1px white solid',marginTop:'15px',marginBottom:'15px'}}></div>
-    <table className="price">
-      <tbody>
-        <tr>
-          <td >Услуга</td>
-          <td >Стоимость (мастер/топ-мастер)</td>
-        </tr>
-        <tr>
-          <td >Комбинированный маникюр</td>
-          <td >900₽ / 1100₽</td>
-        </tr>
-        <tr>
-          <td >Комбинированный маникюр с укреплением базой или гелем</td>
-          <td >1200₽ / 1400₽</td>
-        </tr>
-        <tr>
-          <td>Комбинированный маникюр с покрытием</td>
-          <td>1600₽ / 1800₽</td>
-        </tr>
-        <tr>
-          <td>Снятие чужой работы</td>
-          <td>200₽ / 300₽</td>
-        </tr>
-        <tr>
-          <td>Ремонт 1 ногтя</td>
-          <td>50₽ / 100₽</td>
-        </tr>
-        <tr>
-          <td>Френч</td>
-          <td>400₽ / 600₽</td>
-        </tr>
-        <tr>
-          <td>Дизайн</td>
-          <td>от 25₽ / 50₽</td>
-        </tr>
-        <tr>
-          <td>Парафинотерапия</td>
-          <td>400₽ / 400₽</td>
-        </tr>
-      </tbody>
-    </table>
-    <a href="https://n900730.yclients.com" target="_blank"><div style={{position:'absolute',left:'73%',bottom:'0'}}><img src={regSvg}></img></div></a>
-                    </div> 
-                    <div className="title" >Фотогалерея 
-                    </div>
-                    <div style={{width:'200px',borderTop:'1px white solid',marginTop:'15px',marginBottom:'15px'}}></div>
-                   <div className="slider_manicure">
-                   <button style={{ background: 'transparent', border: 'none',marginRight:'6%' }} onClick={goToPrevSlide}>
-  <img src={arrowLSvg} alt="slide" style={{ }} />
-</button>
-      
-                        <Slider ref={sliderRef} {...settings}>
-                        {images.map((image, index) => (
-            <div key={index} className="slide" style={{width:'231px'}}>
-              <img src={image} alt={`Slide ${index + 1}`} style={{justifyContent:'center'}} />
-            </div>
-          ))}
-                        </Slider>
-                        <button style={{background: 'transparent', border: 'none', width:'10%'}} onClick={goToNextSlide}>
-  <img src={arrowRSvg} alt="slide" style={{ }} />
-</button>
-                        </div>
-                        <div className="block" style={{ height: '600px'}}>
-          <div className="title">Мастера</div>
-          <div style={{width:'100px',borderTop:'1px white solid',marginTop:'15px',marginBottom:'15px'}}></div>
-     
-        <div style={{width:'72%',float:'left',textAlign:'end'}}><img src={arrowRightSvg}></img></div>
-      
-          <div className="empList">
-            <EmployeeCard imageSrc={master1} name={'Людмила'} specialization={'Мастер маникюра'} bool={false}/>
-            <EmployeeCard imageSrc={master3} name={'Вероника'} specialization={'Мастер маникюра'} bool={false}/>
-            <EmployeeCard imageSrc={master4} name={'Алина'} specialization={'Топ-мастер маникюра'} bool={false}/>
-          </div>
+import React from 'react';
+import { Link } from 'react-router-dom';
 
-        </div>
-                  
-            </div> )
-}
-export default Manicure
+import manicure1 from '../assets/img/manicure1.svg';
+import manicure2 from '../assets/img/manicure2.svg';
+import manicure3 from '../assets/img/manicure3.svg';
+import master1 from '../assets/img/master1.svg';
+import master3 from '../assets/img/master3.svg';
+import master4 from '../assets/img/master4.svg';
+
+const bookingUrl = 'https://n900730.yclients.com';
+
+const priceList = [
+  ['Комбинированный маникюр', '900 ₽ / 1 100 ₽'],
+  [
+    'Комбинированный маникюр с укреплением базой или гелем',
+    '1 200 ₽ / 1 400 ₽',
+  ],
+  ['Комбинированный маникюр с покрытием', '1 600 ₽ / 1 800 ₽'],
+  ['Снятие чужой работы', '200 ₽ / 300 ₽'],
+  ['Ремонт 1 ногтя', '50 ₽ / 100 ₽'],
+  ['Френч', '400 ₽ / 600 ₽'],
+  ['Дизайн', 'от 25 ₽ / 50 ₽'],
+  ['Парафинотерапия', '400 ₽ / 400 ₽'],
+];
+
+const gallery = [manicure1, manicure2, manicure3];
+const masters = [
+  { name: 'Людмила', role: 'Мастер маникюра', image: master1 },
+  { name: 'Вероника', role: 'Мастер маникюра', image: master3 },
+  { name: 'Алина', role: 'Топ-мастер маникюра', image: master4 },
+];
+
+const Manicure: React.FC = () => (
+  <main className="manicure-page">
+    <nav className="page-breadcrumbs" aria-label="Хлебные крошки">
+      <Link to="/">Главная</Link>
+      <span aria-hidden="true">/</span>
+      <Link to="/service-catalog">Услуги</Link>
+      <span aria-hidden="true">/</span>
+      <span>Маникюр</span>
+    </nav>
+
+    <p className="manicure-page__eyebrow">Yagoda · Услуги</p>
+    <h1>Маникюр</h1>
+
+    <section
+      className="manicure-page__section"
+      aria-labelledby="manicure-price-title"
+    >
+      <h2 id="manicure-price-title">Прайс-лист</h2>
+      <div className="manicure-price-wrap">
+        <table className="manicure-price">
+          <thead>
+            <tr>
+              <th scope="col">Услуга</th>
+              <th scope="col">Мастер / топ-мастер</th>
+            </tr>
+          </thead>
+          <tbody>
+            {priceList.map(([service, price]) => (
+              <tr key={service}>
+                <td>{service}</td>
+                <td>{price}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section
+      className="manicure-page__section"
+      aria-labelledby="manicure-gallery-title"
+    >
+      <h2 id="manicure-gallery-title">Работы мастеров</h2>
+      <div className="manicure-gallery">
+        {gallery.map((image, index) => (
+          <img
+            key={`${image}-${index}`}
+            src={image}
+            alt={`Пример работы мастера ${index + 1}`}
+            loading="lazy"
+          />
+        ))}
+      </div>
+    </section>
+
+    <section
+      className="manicure-page__section"
+      aria-labelledby="manicure-masters-title"
+    >
+      <h2 id="manicure-masters-title">Мастера</h2>
+      <div className="manicure-masters">
+        {masters.map((master) => (
+          <article className="manicure-master" key={master.name}>
+            <img
+              src={master.image}
+              alt={`${master.name}, ${master.role}`}
+              loading="lazy"
+            />
+            <h3>{master.name}</h3>
+            <p>{master.role}</p>
+          </article>
+        ))}
+      </div>
+    </section>
+
+    <section
+      className="manicure-page__section manicure-booking"
+      aria-label="Онлайн-запись"
+    >
+      <p>Выберите удобное время для визита.</p>
+      <a href={bookingUrl} target="_blank" rel="noreferrer">
+        Записаться онлайн <span aria-hidden="true">→</span>
+      </a>
+    </section>
+  </main>
+);
+
+export default Manicure;

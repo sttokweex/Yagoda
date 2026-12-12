@@ -1,0 +1,797 @@
+.catalog-page,
+.manicure-page,
+.product-page {
+  width: min(100% - 48px, 1240px);
+  margin: 0 auto;
+  padding: clamp(36px, 6vw, 78px) 0;
+}
+
+.catalog-page__intro {
+  max-width: 700px;
+  margin-bottom: 38px;
+}
+
+.page-breadcrumbs {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 45px;
+  color: rgba(231, 220, 203, 0.55);
+  font-size: 12px;
+}
+
+.page-breadcrumbs a {
+  color: rgba(231, 220, 203, 0.76);
+  text-decoration: none;
+}
+
+.catalog-page__eyebrow,
+.manicure-page__eyebrow {
+  margin: 0 0 12px;
+  color: #c8b69b;
+  font-size: 11px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.catalog-page__intro h1,
+.manicure-page h1,
+.product-page h1 {
+  margin: 0;
+  color: #f4f0e9;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: clamp(42px, 6vw, 70px);
+  font-weight: 400;
+  letter-spacing: -0.04em;
+  line-height: 1;
+}
+
+.catalog-page__lead {
+  max-width: 520px;
+  margin: 18px 0 0;
+  color: #a7aea6;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.service-card {
+  display: block;
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid rgba(231, 220, 203, 0.12);
+  background: #0c211d;
+  color: #f4f0e9;
+  text-decoration: none;
+  transition:
+    border-color 0.2s ease,
+    transform 0.2s ease;
+}
+
+.service-card:hover,
+.service-card:focus-visible {
+  transform: translateY(-3px);
+  border-color: rgba(231, 220, 203, 0.42);
+}
+
+.service-card__image {
+  overflow: hidden;
+  background: #183a33;
+}
+
+.service-card__image img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1.45 / 1;
+  object-fit: cover;
+  transition: transform 0.35s ease;
+}
+
+.service-card:hover .service-card__image img {
+  transform: scale(1.035);
+}
+
+.service-card__copy {
+  position: relative;
+  padding: 18px 20px 20px;
+}
+
+.service-card__number {
+  display: block;
+  margin-bottom: 11px;
+  color: #a7aea6;
+  font-size: 10px;
+  letter-spacing: 0.12em;
+}
+
+.service-card h2 {
+  margin: 0 0 15px;
+  color: #f4f0e9;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 24px;
+  font-weight: 400;
+}
+
+.service-card__detail {
+  display: flex;
+  justify-content: space-between;
+  color: #c8b69b;
+  font-size: 11px;
+}
+
+.catalog-page__footnote {
+  margin: 22px 0 0;
+  color: #a7aea6;
+  font-size: 12px;
+}
+
+.manicure-page__section {
+  margin-top: clamp(44px, 7vw, 82px);
+}
+
+.manicure-page__section h2 {
+  margin: 0 0 24px;
+  color: #f4f0e9;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: clamp(30px, 4vw, 46px);
+  font-weight: 400;
+}
+
+.manicure-price {
+  width: 100%;
+  max-width: 850px;
+  border-collapse: collapse;
+  color: #f4f0e9;
+  font-size: 13px;
+}
+
+.manicure-price th,
+.manicure-price td {
+  padding: 16px 18px;
+  border-bottom: 1px solid rgba(231, 220, 203, 0.14);
+  text-align: left;
+  vertical-align: top;
+}
+
+.manicure-price th {
+  color: #c8b69b;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.manicure-price td:last-child,
+.manicure-price th:last-child {
+  width: 240px;
+  text-align: right;
+  white-space: nowrap;
+}
+
+.manicure-gallery {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.manicure-gallery img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1 / 1.2;
+  object-fit: cover;
+}
+
+.manicure-masters {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.manicure-master img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 4.7;
+  object-fit: cover;
+  object-position: center top;
+}
+
+.manicure-master h3 {
+  margin: 14px 0 5px;
+  color: #f4f0e9;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 21px;
+  font-weight: 400;
+}
+
+.manicure-master p {
+  margin: 0;
+  color: #a7aea6;
+  font-size: 12px;
+}
+
+.manicure-booking {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 26px;
+  border: 1px solid rgba(231, 220, 203, 0.2);
+  background: #0c211d;
+}
+
+.manicure-booking p {
+  margin: 0;
+  color: #e7dccb;
+  font-size: 14px;
+}
+
+.manicure-booking a {
+  display: inline-flex;
+  min-height: 46px;
+  align-items: center;
+  gap: 20px;
+  padding: 0 18px;
+  background: #e7dccb;
+  color: #102b26;
+  font-size: 12px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.product-page {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(280px, 0.95fr);
+  align-items: center;
+  gap: clamp(30px, 7vw, 90px);
+}
+
+.product-page__image {
+  display: block;
+  width: 100%;
+  background: #0c211d;
+}
+
+.product-page__price {
+  margin: 20px 0 28px;
+  color: #d3bfa4;
+  font-size: 22px;
+}
+
+.product-page__back {
+  display: inline-flex;
+  margin-bottom: 38px;
+  color: #c8b69b;
+  font-size: 12px;
+  text-decoration: none;
+}
+
+.shop-page {
+  width: min(100% - 48px, 1240px);
+  margin: 0 auto;
+  padding: clamp(36px, 6vw, 78px) 0;
+}
+
+.shop-page__intro {
+  margin-bottom: 34px;
+}
+
+.shop-page__intro h1 {
+  margin: 0;
+  color: #f4f0e9;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: clamp(42px, 6vw, 70px);
+  font-weight: 400;
+  letter-spacing: -0.04em;
+}
+
+.shop-page__intro > p:last-child {
+  max-width: 500px;
+  color: #a7aea6;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.shop-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  margin: 28px 0 20px;
+}
+
+.shop-search {
+  display: flex;
+  width: min(100%, 380px);
+  min-height: 46px;
+  align-items: center;
+  gap: 12px;
+  padding: 0 14px;
+  border: 1px solid rgba(231, 220, 203, 0.22);
+  background: #0c211d;
+}
+
+.shop-search svg {
+  width: 18px;
+  flex: 0 0 18px;
+  fill: none;
+  stroke: #c8b69b;
+  stroke-width: 1.6;
+}
+
+.shop-search input {
+  width: 100%;
+  border: 0;
+  background: transparent;
+  color: #f4f0e9;
+  font: inherit;
+  font-size: 12px;
+  outline: 0;
+}
+
+.shop-search input::placeholder {
+  color: #929b93;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  clip-path: inset(50%);
+}
+
+.shop-page .sort {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #a7aea6;
+  font-size: 11px;
+}
+
+.shop-page .sort select {
+  min-height: 42px;
+  padding: 0 34px 0 12px;
+  border: 1px solid rgba(231, 220, 203, 0.22);
+  border-radius: 0;
+  background: #0c211d;
+  color: #e7dccb;
+  font: inherit;
+  cursor: pointer;
+}
+
+.shop-page .sort option {
+  background: #0c211d;
+}
+
+.shop-page .categories {
+  overflow-x: auto;
+  margin: 0 0 28px;
+}
+
+.shop-page .categories ul {
+  display: flex;
+  width: max-content;
+  gap: 9px;
+  margin: 0;
+  padding: 0 0 4px;
+  list-style: none;
+}
+
+.shop-page .categories li {
+  margin: 0;
+  padding: 0;
+  background: transparent;
+}
+
+.shop-page .categories button {
+  min-height: 38px;
+  padding: 0 14px;
+  border: 1px solid rgba(231, 220, 203, 0.2);
+  background: transparent;
+  color: #c6c8c0;
+  font: inherit;
+  font-size: 11px;
+  white-space: nowrap;
+}
+
+.shop-page .categories button.active,
+.shop-page .categories button:hover {
+  border-color: #d3bfa4;
+  background: #d3bfa4;
+  color: #102b26;
+}
+
+.shop-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.shop-grid .product-block-wrapper {
+  display: block;
+}
+
+.shop-grid .product-block {
+  display: flex;
+  width: auto;
+  height: 100%;
+  flex-direction: column;
+  margin: 0;
+  padding: 12px;
+  border: 1px solid rgba(231, 220, 203, 0.12);
+  background: #0c211d;
+  text-align: left;
+}
+
+.shop-grid .product-block > a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.shop-grid .product-block__image {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  background: #183a33;
+}
+
+.shop-grid .product-block__title {
+  min-height: 42px;
+  margin: 15px 0 7px;
+  color: #f4f0e9;
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0;
+  line-height: 1.5;
+}
+
+.shop-grid .product-block__nal {
+  margin: 0;
+  color: #9eaa9f;
+  font-size: 10px;
+  font-weight: 400;
+}
+
+.shop-grid .product-block__bottom {
+  margin-top: auto;
+  padding-top: 20px;
+}
+
+.shop-grid .product-block__price {
+  color: #e7dccb;
+  font-size: 15px;
+}
+
+.shop-grid .button--outline {
+  min-height: 38px;
+  padding: 7px 10px;
+  background: transparent;
+  font-size: 11px;
+}
+
+.shop-grid .button--outline span {
+  font-size: 11px;
+}
+
+.shop-grid .button--outline:hover span {
+  color: #102b26;
+}
+
+.shop-state {
+  padding: 50px 20px;
+  border: 1px solid rgba(231, 220, 203, 0.14);
+  color: #e7dccb;
+  text-align: center;
+}
+
+.shop-state h2 {
+  margin: 0 0 10px;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 28px;
+  font-weight: 400;
+}
+
+.shop-state p {
+  margin: 0 0 20px;
+  color: #a7aea6;
+  font-size: 13px;
+}
+
+.order-success-page {
+  display: grid;
+  min-height: 62vh;
+  place-items: center;
+  padding: 48px 24px;
+  text-align: center;
+}
+
+.order-success {
+  max-width: 560px;
+}
+
+.order-success__mark {
+  display: inline-grid;
+  width: 58px;
+  height: 58px;
+  place-items: center;
+  margin-bottom: 22px;
+  border: 1px solid rgba(231, 220, 203, 0.45);
+  border-radius: 50%;
+  color: #d3bfa4;
+  font-size: 24px;
+}
+
+.order-success__title {
+  margin: 0;
+  color: #f4f0e9;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: clamp(38px, 5vw, 58px);
+  font-weight: 400;
+}
+
+.order-success__message {
+  margin: 16px 0 25px;
+  color: #a7aea6;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.container--cart {
+  width: min(100% - 48px, 820px);
+  padding: 45px 0;
+}
+
+.cart .content__title {
+  color: #f4f0e9;
+}
+
+.cart .cart__bottom-details {
+  color: #d8d6cf;
+}
+
+.cart__item {
+  border-color: rgba(231, 220, 203, 0.15);
+}
+
+.cart__empty {
+  color: #e7dccb;
+}
+
+.cart--empty {
+  color: #e7dccb;
+}
+
+.cart--empty p {
+  color: #a7aea6;
+}
+
+.cart--empty img {
+  max-width: 240px;
+  border-radius: 4px;
+}
+
+.cart--empty .button {
+  background: #d3bfa4;
+  color: #102b26;
+}
+
+.manicure-price-wrap {
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+@media (max-width: 700px) {
+  .cart__item {
+    display: grid;
+    grid-template-columns: 64px minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .cart__item-img {
+    width: 64px;
+    margin: 0;
+  }
+
+  .cart__item-img img {
+    width: 64px;
+    height: 64px;
+  }
+
+  .cart__item-info {
+    width: auto;
+    grid-column: 2 / 4;
+  }
+
+  .cart__item-info h4 {
+    font-size: 15px;
+  }
+
+  .cart__item-count,
+  .cart__item-price,
+  .cart__item-remove {
+    width: auto;
+  }
+
+  .cart__item-count {
+    justify-content: flex-start;
+    gap: 10px;
+  }
+
+  .cart__item-price {
+    justify-content: flex-end;
+    font-size: 14px;
+  }
+
+  .cart__bottom-details span {
+    font-size: 13px;
+  }
+
+  .cart__bottom-buttons {
+    flex-direction: column-reverse;
+    gap: 12px;
+  }
+
+  .cart__bottom-buttons .button,
+  .cart__bottom-buttons .pay-btn {
+    width: 100%;
+  }
+
+  .cart--empty {
+    width: calc(100% - 32px);
+    margin: 45px auto;
+  }
+}
+
+.cart__clear {
+  padding: 8px;
+  border: 0;
+  background: transparent;
+  color: #a7aea6;
+  font: inherit;
+  font-size: 12px;
+}
+
+.cart__clear:hover {
+  color: #e7dccb;
+}
+
+.order__form .form-group__label {
+  display: block;
+  margin-bottom: 8px;
+  color: #e7dccb;
+  font-weight: 600;
+}
+
+.order__form .form-group input[type='text'],
+.order__form .form-group input[type='tel'] {
+  border: 1px solid rgba(231, 220, 203, 0.24);
+  border-radius: 0;
+  background: #0c211d;
+  color: #f4f0e9;
+}
+
+.order__form .radio-group {
+  justify-content: flex-start;
+  gap: 24px;
+}
+
+.order__form .radio-group label {
+  color: #d6d5cd;
+  font-size: 13px;
+}
+
+.order__error {
+  color: #f0a29b;
+  font-size: 13px;
+}
+
+.pay-btn:disabled {
+  cursor: wait;
+  opacity: 0.65;
+}
+
+@media (max-width: 850px) {
+  .service-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .product-page {
+    grid-template-columns: 1fr;
+  }
+
+  .shop-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 560px) {
+  .catalog-page,
+  .manicure-page,
+  .product-page {
+    width: calc(100% - 32px);
+  }
+
+  .page-breadcrumbs {
+    margin-bottom: 32px;
+  }
+
+  .service-grid {
+    gap: 11px;
+  }
+
+  .service-card__copy {
+    padding: 13px;
+  }
+
+  .service-card h2 {
+    font-size: 19px;
+  }
+
+  .service-card__detail {
+    font-size: 10px;
+  }
+
+  .manicure-price th,
+  .manicure-price td {
+    padding: 12px 8px;
+    font-size: 11px;
+  }
+
+  .manicure-price td:last-child,
+  .manicure-price th:last-child {
+    width: auto;
+  }
+
+  .manicure-gallery {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .manicure-masters {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .shop-page {
+    width: calc(100% - 32px);
+  }
+
+  .container--cart {
+    width: calc(100% - 32px);
+  }
+
+  .shop-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .shop-grid .product-block {
+    padding: 8px;
+  }
+
+  .shop-grid .product-block__bottom {
+    align-items: start;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .shop-toolbar {
+    align-items: stretch;
+  }
+
+  .shop-page .sort {
+    justify-content: space-between;
+  }
+}

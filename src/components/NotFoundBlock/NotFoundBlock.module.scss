@@ -1,15 +1,39 @@
 .root {
-  padding: 100px;
+  padding: clamp(70px, 12vw, 150px) 24px;
   max-width: 750px;
   margin: 0 auto;
   text-align: center;
 
-  span {
-    font-size: 64px;
-    color: #d8d0c2;
+  h1 {
+    margin: 12px 0;
+    color: #f4f0e9;
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: clamp(36px, 5vw, 56px);
+    font-weight: 400;
   }
 }
 
+.mark {
+  color: #c8b69b;
+  font-size: 12px;
+  letter-spacing: 0.2em;
+}
+
 .description {
-  font-size: 22px;
+  margin: 0 0 25px;
+  color: #a7aea6;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.homeLink {
+  display: inline-flex;
+  min-height: 46px;
+  align-items: center;
+  padding: 0 18px;
+  background: #d3bfa4;
+  color: #102b26;
+  font-size: 12px;
+  font-weight: 600;
+  text-decoration: none;
 }

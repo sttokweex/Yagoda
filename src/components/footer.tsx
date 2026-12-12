@@ -1,27 +1,47 @@
-import React from "react"; 
-import tgSvg from '../assets/img/tg.svg'
-import instSvg from '../assets/img/inst.svg'
-import emailSvg from '../assets/img/mail.svg'
-import viberSvg from '../assets/img/viber.svg'
-import numberSvg from '../assets/img/number.svg'
-import timeSvg from '../assets/img/time.svg'
-import logoSvg from '../assets/img/logo.svg'
-export  const Footer:React.FC = () =>{
-    return(<div className="block footer">
-        <div className="footer_block">
-            <div className="footer_info"><div className="footer_title">Информация</div><div className="text"> Главная<br/> Акции<br/> Процедуры<br/> Магазин<br/> Онлайн-запись<br/>Партнёрам<br/> Способы оплаты <br/>Как сделать заказ?</div></div>
-            <div className="about"> <div className="footer_title">Контактная информация</div><div className="text_about">ИП Пархутова Алина Евгеньевна<br/>
-государственная регистрация<br/> №690867884 от 31.07.2020. <br/>
-Логойским горисполкомом<br/>
-Защита прав потребителей +375259990755</div></div>
-            <div className="socialNet">
-                <div className="footer_title">Соц.сети</div>
-                <div className="networks"><img src={tgSvg}/><img src={instSvg}/><img src={emailSvg}/><img src={viberSvg}/></div>
-                <div className="number_phone"><img src={numberSvg}/> <div className="number">+7-923-223-22-25</div></div>
-                <div className="time"><img src={timeSvg}/> <div className="time_text">10:00-20:00, без выходных</div></div>
-            </div>
-            <div className="logo"><img src={logoSvg}/></div>
-        </div>
-    </div>)
-}
-export default Footer
+import React from 'react';
+import { Link } from 'react-router-dom';
+import logoSvg from '../assets/img/logo.svg';
+
+const Footer: React.FC = () => (
+  <footer className="site-footer">
+    <div className="site-footer__main">
+      <div className="site-footer__brand-block">
+        <Link to="/" aria-label="Yagoda — на главную">
+          <img src={logoSvg} alt="Yagoda" />
+        </Link>
+        <p>Пространство красоты в Новосибирске</p>
+      </div>
+      <nav className="site-footer__nav" aria-label="Ссылки в подвале">
+        <Link to="/service-catalog">Услуги</Link>
+        <Link to="/home">Магазин</Link>
+        <Link to="/#about">О салоне</Link>
+        <Link to="/#contacts">Контакты</Link>
+      </nav>
+      <div className="site-footer__contact">
+        <span>Мы на связи</span>
+        <a href="tel:+79232232225">+7 923 223-22-25</a>
+        <p>Ежедневно, 10:00–20:00</p>
+      </div>
+      <a
+        className="site-footer__booking"
+        href="https://n900730.yclients.com"
+        target="_blank"
+        rel="noreferrer"
+      >
+        Онлайн-запись <span aria-hidden="true">→</span>
+      </a>
+    </div>
+    <div className="site-footer__bottom">
+      <span>© Yagoda · Новосибирск</span>
+      <a
+        href="https://2gis.ru/novosibirsk/geo/70000001069879080"
+        target="_blank"
+        rel="noreferrer"
+      >
+        Открыть на карте →
+      </a>
+    </div>
+  </footer>
+);
+
+export default Footer;

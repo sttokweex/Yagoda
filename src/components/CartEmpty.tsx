@@ -8,10 +8,8 @@ export const CartEmpty: React.FC = () => (
     <h2>
       Корзина пустая <span>😕</span>
     </h2>
-    <p>
-      Для того, чтобы заказать средства для ухода, перейдите в каталог.
-    </p>
-    <img src={cartEmptyImg} alt="Empty cart" />
+    <p>Для того, чтобы заказать средства для ухода, перейдите в каталог.</p>
+    <img src={cartEmptyImg} alt="Пустая корзина" />
     <Link to="/home" className="button button--black">
       <span>Перейти в каталог</span>
     </Link>
